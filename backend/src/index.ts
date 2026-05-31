@@ -10,6 +10,10 @@ import borrowerRoutes from './routes/borrower.routes';
 import opsRoutes from './routes/ops.routes';
 import { errorHandler } from './middleware/error';
 
+console.log("MONGO_URI exists:", !!process.env.MONGO_URI);
+console.log("JWT_SECRET exists:", !!process.env.JWT_SECRET);
+console.log("PORT:", process.env.PORT);
+
 const app = express();
 const uploadDir = path.join(__dirname, '../uploads');
 
